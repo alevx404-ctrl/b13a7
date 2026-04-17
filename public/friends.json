@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Jenkins",
+    "picture": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+    "email": "sarah.j@example.com",
+    "days_since_contact": 25,
+    "status": "overdue",
+    "tags": [
+      "college",
+      "close friend"
+    ],
+    "bio": "Met in university. Loves hiking and deep conversations about tech.",
+    "goal": 14,
+    "next_due_date": "2025-06-10"
+  },
+  {
+    "id": 2,
+    "name": "Marcus Chen",
+    "picture": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e",
+    "email": "mchen_dev@example.com",
+    "days_since_contact": 4,
+    "status": "on-track",
+    "tags": [
+      "work",
+      "mentor"
+    ],
+    "bio": "Former lead developer at my first job. Great source of career advice.",
+    "goal": 30,
+    "next_due_date": "2025-07-15"
+  },
+  {
+    "id": 3,
+    "name": "Elena Rodriguez",
+    "picture": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80",
+    "email": "elena.rod@example.com",
+    "days_since_contact": 45,
+    "status": "overdue",
+    "tags": [
+      "childhood",
+      "hometown"
+    ],
+    "bio": "Grew up on the same street. She's now a professional landscape photographer.",
+    "goal": 30,
+    "next_due_date": "2025-05-12"
+  },
+  {
+    "id": 4,
+    "name": "David 'Dax' Miller",
+    "picture": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e",
+    "email": "dax.miller@example.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": [
+      "gym",
+      "hobby"
+    ],
+    "bio": "My main lifting partner. Always motivated and keeps me consistent.",
+    "goal": 7,
+    "next_due_date": "2025-07-04"
+  },
+  {
+    "id": 5,
+    "name": "Priya Sharma",
+    "picture": "https://images.unsplash.com/photo-1517841905240-472988babdf9",
+    "email": "priya.s@example.com",
+    "days_since_contact": 10,
+    "status": "almost-due",
+    "tags": [
+      "travel",
+      "friend"
+    ],
+    "bio": "Met during a backpacking trip in Thailand. Currently on a silent retreat.",
+    "goal": 21,
+    "next_due_date": "2025-08-15"
+  },
+  {
+    "id": 6,
+    "name": "Liam O'Connor",
+    "picture": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+    "email": "liam.oc@example.com",
+    "days_since_contact": 60,
+    "status": "almost-due",
+    "tags": [
+      "networking",
+      "investor"
+    ],
+    "bio": "Angel investor. Waiting for his busy season to end before reaching out again.",
+    "goal": 45,
+    "next_due_date": "2025-09-01"
+  },
+  {
+    "id": 7,
+    "name": "Aisha Khan",
+    "picture": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1",
+    "email": "aisha.khan@example.com",
+    "days_since_contact": 30,
+    "status": "on-track",
+    "tags": [
+      "university",
+      "study group"
+    ],
+    "bio": "Met in a study group for our computer science course. Always helpful with coding questions.",
+    "goal": 14,
+    "next_due_date": "2025-07-20"
+  },
+  {
+    "id": 8,
+    "name": "Carlos Mendez",
+    "picture": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce",
+    "email": "carlos.mendez@example.com",
+    "days_since_contact": 15,
+    "status": "on-track",
+    "tags": [
+      "work",
+      "colleague"
+    ],
+    "bio": "Colleague from my previous job. Great at problem-solving and brainstorming.",
+    "goal": 21,
+    "next_due_date": "2025-07-10"
+  }
+
+]
